@@ -6,6 +6,7 @@
 //  Copyright © 2016 Gary. All rights reserved.
 //
 
+#include <cstdint>
 #include <iostream>
 #include <string>
 #include <math.h>
